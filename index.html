@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Image Viewer Demo</title>
+  <link rel="stylesheet" href="viewer.css" />
+</head>
+<body>
+  <main id="page">
+    <h1>Image Viewer Demo</h1>
+    <p>This page shows the reusable viewer with local demo images. Open this file in your browser (no build step needed).</p>
+
+    <div id="demo-viewer" class="comic-viewer">
+      <h2 class="cv-title">Title</h2>
+      <div class="cv-controls top">
+        <button data-action="first">|&lt;</button>
+        <button data-action="prev">&lt; Prev</button>
+        <button data-action="random">Random</button>
+        <button data-action="next">Next &gt;</button>
+        <button data-action="last">&gt;|</button>
+      </div>
+
+      <div class="cv-frame">
+        <img alt="" />
+      </div>
+
+      <div class="cv-controls bottom">
+        <button data-action="first">|&lt;</button>
+        <button data-action="prev">&lt; Prev</button>
+        <button data-action="random">Random</button>
+        <button data-action="next">Next &gt;</button>
+        <button data-action="last">&gt;|</button>
+      </div>
+
+      <div class="cv-links">
+        <div class="cv-link cv-permalink"></div>
+        <div class="cv-link cv-direct"></div>
+      </div>
+    </div>
+  </main>
+
+  <script src="viewer.js"></script>
+  <script>
+    // Demo configuration using local files.
+    ComicViewer.init('#demo-viewer', {
+      baseDir: './demo-images/',
+      files: ['comic1.svg', 'comic2.svg', 'comic3.svg'],
+      titles: {
+        'comic1.svg': 'Abstraction (demo)',
+        'comic2.svg': 'Cat Logic (demo)',
+        'comic3.svg': 'Box Jump (demo)',
+      },
+      permalinks: {
+        'comic1.svg': 'https://example.com/comic1',
+        'comic2.svg': 'https://example.com/comic2',
+        'comic3.svg': 'https://example.com/comic3',
+      },
+      startIndex: 0,
+    });
+  </script>
+</body>
+</html>

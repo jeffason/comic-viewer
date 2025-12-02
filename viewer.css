@@ -1,0 +1,106 @@
+#page {
+  max-width: 800px;
+  margin: 30px auto 60px;
+  padding: 0 12px;
+  font-family: "Trebuchet MS", "Lucida Grande", Arial, sans-serif;
+  color: #001;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 16px;
+  color: #253045;
+}
+
+p {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.comic-viewer {
+  max-width: 720px;
+  margin: 0 auto;
+  text-align: center;
+  color: #001;
+}
+
+.comic-viewer h2 {
+  margin: 0 0 12px;
+  font-size: 26px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: #253045;
+}
+
+.cv-controls {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 6px 0 12px;
+}
+
+.cv-controls.bottom {
+  margin-top: 14px;
+}
+
+.cv-controls button {
+  min-width: 70px;
+  padding: 8px 12px;
+  border: 1px solid #6f7c8c;
+  border-radius: 6px;
+  background: linear-gradient(#8b97a6, #6f7c8c);
+  color: #fff;
+  font-weight: 700;
+  font-size: 13px;
+  text-shadow: 0 -1px 0 rgba(0, 0, 0, 0.35);
+  cursor: pointer;
+  box-shadow: 0 2px 0 #57616f;
+}
+
+.cv-controls button:active {
+  transform: translateY(1px);
+  box-shadow: 0 1px 0 #57616f;
+}
+
+.cv-controls button:disabled {
+  opacity: 0.55;
+  cursor: default;
+  transform: none;
+  box-shadow: 0 2px 0 #57616f;
+}
+
+.cv-frame {
+  border: 2px solid #000;
+  padding: 16px 12px 12px;
+  display: inline-block;
+  background: #fafafa;
+}
+
+.cv-frame img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.cv-links {
+  font-size: 13px;
+  margin-top: 10px;
+  line-height: 1.4;
+}
+
+.cv-link a {
+  color: #5b7aa5;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.cv-link a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 540px) {
+  .cv-controls button {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+}
